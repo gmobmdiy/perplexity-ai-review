@@ -18,6 +18,8 @@
 
 顺便说一下，Perplexity这个词本身的意思是"困惑、茫然"，或者"令人费解的事物"。用这个名字做搜索引擎，还挺有意思的——它的使命就是帮你解决困惑。
 
+<img width="2000" height="988" alt="image" src="https://github.com/user-attachments/assets/a9211728-a12a-4597-a72a-917f44b10c20" />
+
 ---
 
 ## Perplexity到底好在哪儿
